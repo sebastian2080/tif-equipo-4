@@ -40,8 +40,7 @@ function renderHeader() {
 
     const navItems = SITE_CONFIG.menu.map(item => {
         const isActive = currentPage === item.href ? 'active' : '';
-        return `<li><a href="item.href"class="{isActive}">${item.label}</a></li>`;
-    }).join('');
+return `<li><a href="${item.href}" class="${isActive}">${item.label}</a></li>`;    }).join('');
 
     header.innerHTML = `
         <div class="top-banner">
@@ -85,8 +84,7 @@ function renderFooter() {
     if (!footer) return;
 
     const links = SITE_CONFIG.menu.map(item =>
-        `<li><a href="item.href">{item.label}</a></li>`
-    ).join('');
+`<li><a href="${item.href}">${item.label}</a></li>`    ).join('');
 
     footer.innerHTML = `
         <div class="site-footer">
@@ -108,8 +106,7 @@ function renderFooter() {
                             <li>📍 ${SITE_CONFIG.address}</li>
                             <li>🕒 ${SITE_CONFIG.hours}</li>
                             <li>📱 WhatsApp: ${SITE_CONFIG.phone}</li>
-                            <li>📸 <a href="SITECONFIG.instagramUrl"target="blank">{SITE_CONFIG.instagram}</a></li>
-                            <li><a href="admin.html">⚙️ Panel Coordinadores</a></li>
+<li>📸 <a href="${SITE_CONFIG.instagramUrl}" target="_blank" rel="noopener noreferrer">${SITE_CONFIG.instagram}</a></li>                            <li><a href="admin.html">⚙️ Panel Coordinadores</a></li>
                         </ul>
                     </div>
                 </div>
