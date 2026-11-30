@@ -40,7 +40,12 @@ function renderHeader() {
 
     const navItems = SITE_CONFIG.menu.map(item => {
         const isActive = currentPage === item.href ? 'active' : '';
+<<<<<<< HEAD
 return `<li><a href="${item.href}" class="${isActive}">${item.label}</a></li>`;    }).join('');
+=======
+        return `<li><a href="${item.href}" class="${isActive}">${item.label}</a></li>`;
+    }).join('');
+>>>>>>> origin/main
 
     header.innerHTML = `
         <div class="top-banner">
@@ -48,11 +53,10 @@ return `<li><a href="${item.href}" class="${isActive}">${item.label}</a></li>`; 
         </div>
         <div class="site-header">
             <div class="container navbar">
-                <!-- TODO EQUIPO 4: Reemplazar el badge "UB" por la imagen oficial del logo en public/images/ -->
-               <a href="index.html" class="brand">
-    <img src="images/logo.png" alt="Logo Último Bondi" class="brand-logo">
-    <span class="brand-text">ÚLTIMO <span>BONDI</span></span>
-</a>
+                <a href="index.html" class="brand">
+                    <img src="images/logo.png" alt="Logo Último Bondi" class="brand-logo">
+                    <span class="brand-text">ÚLTIMO <span>BONDI</span></span>
+                </a>
 
                 <ul class="nav-links" id="nav-links">
                     ${navItems}
@@ -84,7 +88,12 @@ function renderFooter() {
     if (!footer) return;
 
     const links = SITE_CONFIG.menu.map(item =>
+<<<<<<< HEAD
 `<li><a href="${item.href}">${item.label}</a></li>`    ).join('');
+=======
+        `<li><a href="${item.href}">${item.label}</a></li>`
+    ).join('');
+>>>>>>> origin/main
 
     footer.innerHTML = `
         <div class="site-footer">
@@ -106,7 +115,12 @@ function renderFooter() {
                             <li>📍 ${SITE_CONFIG.address}</li>
                             <li>🕒 ${SITE_CONFIG.hours}</li>
                             <li>📱 WhatsApp: ${SITE_CONFIG.phone}</li>
+<<<<<<< HEAD
 <li>📸 <a href="${SITE_CONFIG.instagramUrl}" target="_blank" rel="noopener noreferrer">${SITE_CONFIG.instagram}</a></li>                            <li><a href="admin.html">⚙️ Panel Coordinadores</a></li>
+=======
+                            <li>📸 <a href="${SITE_CONFIG.instagramUrl}" target="_blank" rel="noopener">${SITE_CONFIG.instagram}</a></li>
+                            <li><a href="admin.html">⚙️ Panel Coordinadores</a></li>
+>>>>>>> origin/main
                         </ul>
                     </div>
                 </div>
@@ -142,14 +156,14 @@ function renderCartModal() {
         if (e.target === modal) modal.classList.remove('open');
     });
 }
+
 function renderWhatsAppFloat() {
     if (document.getElementById('wsp-float-btn')) return;
 
-    const mensaje = encodeURIComponent('Hola Último Bondi! Quiero hacer una consulta.');
     const btn = document.createElement('a');
     btn.id = 'wsp-float-btn';
     btn.className = 'wsp-float';
-    btn.href = `https://wa.link/k7hj2c`;
+    btn.href = 'https://wa.link/k7hj2c';
     btn.target = '_blank';
     btn.rel = 'noopener';
     btn.setAttribute('aria-label', 'Contactar por WhatsApp');
@@ -161,4 +175,3 @@ function renderWhatsAppFloat() {
 
     document.body.appendChild(btn);
 }
-
