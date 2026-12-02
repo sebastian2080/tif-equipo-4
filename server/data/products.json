@@ -1,8 +1,7 @@
-
 [
   {
     "id": 1,
-    "name": "pastel de papas gratinado",
+    "name": "Pastel de papas gratinado",
     "category": "Menú del Día",
     "oldPrice": null,
     "price": 7500,
@@ -33,14 +32,16 @@
   {
     "id": 4,
     "name": "Super Pancho + bebida Brio",
+    "category": "Comidas Rápidas",
     "oldPrice": null,
     "price": 2500,
-    "description": "Pastel de papas casero gratinado.",
+    "featured": false,
+    "description": "Super pancho con aderezos acompañado de bebida Brio bien fría.",
     "urlImg": "images/products/super-pancho.png"
   },
   {
-    "id": 4,
-    "name": "churrasquito a la riojana",
+    "id": 5,
+    "name": "Churrasquito a la riojana con guarnición",
     "category": "Menú del Día",
     "oldPrice": null,
     "price": 8500,
@@ -49,7 +50,7 @@
     "urlImg": "images/products/churrasquito.jpg"
   },
   {
-    "id": 5,
+    "id": 6,
     "name": "Super Pancho + aderezos y Papas Pay",
     "category": "Comidas Rápidas",
     "oldPrice": null,
@@ -59,7 +60,7 @@
     "urlImg": "images/products/super-pancho.png"
   },
   {
-    "id": 6,
+    "id": 7,
     "name": "Empanadas de Carne (x2)",
     "category": "Comidas Rápidas",
     "oldPrice": null,
@@ -69,7 +70,7 @@
     "urlImg": "images/products/empanadas.jfif"
   },
   {
-    "id": 6,
+    "id": 8,
     "name": "Sándwich de Milanesa Completo con papas",
     "category": "Comidas Rápidas",
     "oldPrice": null,
@@ -79,7 +80,7 @@
     "urlImg": "images/products/sandwich-milanesa.jfif"
   },
   {
-    "id": 7,
+    "id": 9,
     "name": "Coca Cola 600 ml",
     "category": "Bebidas",
     "oldPrice": null,
@@ -89,37 +90,37 @@
     "urlImg": "images/products/Coca Cola 600 ml.jfif"
   },
   {
-    "id": 8,
+    "id": 10,
     "name": "Jugo 200 ml",
     "category": "Bebidas",
     "oldPrice": null,
     "price": 1200,
     "featured": false,
-    "description": "Jugo 200 ml Baggio podes pedirlo en los sabores: manzana, naranja o multifrutal.",
+    "description": "Jugo 200 ml Baggio podés pedirlo en los sabores: manzana, naranja o multifrutal.",
     "urlImg": "images/products/Jugo 200 ml.jfif"
   },
   {
-    "id": 10,
+    "id": 11,
     "name": "Cerveza 1L",
     "category": "Bebidas",
     "oldPrice": null,
     "price": 5500,
     "featured": false,
-    "description": "Cerveza fria de 1L.",
+    "description": "Cerveza fría de 1L.",
     "urlImg": "images/products/cerveza.jpg"
   },
   {
-    "id": 11,
-    "name": "té, infusion de hirbas",
+    "id": 12,
+    "name": "Té, infusión de hierbas",
     "category": "Bebidas",
     "oldPrice": null,
     "price": 1500,
     "featured": false,
-    "description": "infusion de hiervas o té a elección.",
+    "description": "Infusión de hierbas o té a elección.",
     "urlImg": "images/products/té.jpg"
   },
   {
-    "id": 12,
+    "id": 13,
     "name": "Coca cola de 2.25 lt",
     "category": "Bebidas",
     "oldPrice": null,
@@ -129,27 +130,27 @@
     "urlImg": "images/products/Coca 2.25 lt.jpg"
   },
   {
-    "id": 13,
+    "id": 14,
     "name": "Jarra de fernet con coca de 1/2 lt",
     "category": "Bebidas",
     "oldPrice": null,
     "price": 6500,
     "featured": false,
-    "description": "fernet con coca preparado en jarra de 500 ml.",
+    "description": "Fernet con coca preparado en jarra de 500 ml.",
     "urlImg": "images/products/fernuco.jpg"
   },
   {
-    "id": 14,
-    "name": "Medialuna de jamon y queso",
+    "id": 15,
+    "name": "Medialuna de jamón y queso",
     "category": "Kiosco y Cafetería",
     "oldPrice": null,
     "price": 1200,
     "featured": false,
-    "description": "Medialuna con Jamon y Queso horneada.",
+    "description": "Medialuna con jamón y queso horneada.",
     "urlImg": "images/products/Medialuna con Jamon y Queso.jfif"
   },
   {
-    "id": 11,
+    "id": 16,
     "name": "Pizza Muzzarella",
     "category": "Pizzas",
     "oldPrice": null,
@@ -159,7 +160,7 @@
     "urlImg": "images/products/pizza muzzarella.jfif"
   },
   {
-    "id": 12,
+    "id": 17,
     "name": "Pizza Napolitana",
     "category": "Pizzas",
     "oldPrice": null,
@@ -169,77 +170,77 @@
     "urlImg": "images/products/pizza napolitana.jfif"
   },
   {
-    "id": 13,
-    "name": "Pebete de jamon y queso",
+    "id": 18,
+    "name": "Pebete de jamón y queso",
     "category": "Sandwiches",
     "oldPrice": null,
     "price": 3000,
     "featured": false,
-    "description": "pebete de miga suave con jamon y queso.",
+    "description": "Pebete de miga suave con jamón y queso.",
     "urlImg": "images/products/pebete.jfif"
   },
   {
-    "id": 14,
-    "name": "Pan araabe con jamon y queso, horneado",
+    "id": 19,
+    "name": "Pan árabe con jamón y queso, horneado",
     "category": "Sandwiches",
     "oldPrice": null,
     "price": 3500,
     "featured": true,
-    "description": "sandwich de pan arabe con jamon y queso calentito.",
+    "description": "Sándwich de pan árabe con jamón y queso calentito.",
     "urlImg": "images/products/panarabe.jfif"
   },
   {
-    "id": 15,
+    "id": 20,
     "name": "Lomito completo con papas fritas",
     "category": "Sandwiches",
     "oldPrice": null,
     "price": 10500,
     "featured": false,
-    "description": "sandwich de lomo completo con papas fritas.",
+    "description": "Sándwich de lomo completo con papas fritas.",
     "urlImg": "images/products/lomito completo.jfif"
   },
   {
-    "id": 16,
+    "id": 21,
     "name": "Tarta individual",
     "category": "Comidas Rápidas",
     "oldPrice": null,
     "price": 5500,
     "featured": true,
-    "description": "tarta de verdura individual.",
+    "description": "Tarta de verdura individual.",
     "urlImg": "images/products/tarta individual.jfif"
   },
   {
-    "id": 17,
-    "name": "sprite 600 ml",
+    "id": 22,
+    "name": "Sprite 600 ml",
     "category": "Bebidas",
     "oldPrice": null,
     "price": 2500,
     "featured": false,
-    "description": "Gaseosa Sprite bien fría en lata.",
+    "description": "Gaseosa Sprite bien fría.",
     "urlImg": "images/products/sprite 600 ml.jfif"
   },
   {
-    "id": 18,
+    "id": 23,
     "name": "Jarra de fernet con coca",
     "category": "Bebidas",
     "oldPrice": null,
     "price": 12000,
     "featured": false,
-    "description": "Jarra de fernet con coca y mucho hielo .",
+    "description": "Jarra de fernet con coca y mucho hielo.",
     "urlImg": "images/products/Jarra de Fernet.jfif"
   },
   {
-    "id": 19,
-    "name": "coca cola 1L",
+    "id": 24,
+    "name": "Coca cola 1L",
     "category": "Bebidas",
     "oldPrice": null,
     "price": 3500,
     "featured": false,
-    "description": "coca cola bien fria en botella de vidrio de 1 litro.",
+    "description": "Coca cola bien fría en botella de vidrio de 1 litro.",
     "urlImg": "images/products/coca cola 1l.jfif"
   },
   {
-    "id": 20,
+    "id": 25,
     "name": "Agua saborizada",
     "category": "Bebidas",
     "oldPrice": null,
@@ -249,3 +250,4 @@
     "urlImg": "images/products/Agua Saborizada 1.5 L.jfif"
   }
 ]
+
