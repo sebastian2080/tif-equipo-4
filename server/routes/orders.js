@@ -129,3 +129,4 @@ router.delete('/:orderId', (req, res) => {
     res.json({ message: 'Pedido eliminado correctamente' });
 });
 
+module.exports = router;

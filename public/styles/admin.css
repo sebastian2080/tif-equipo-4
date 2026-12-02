@@ -226,3 +226,72 @@ body {
     display: grid;
     gap: 1rem;
 }
+.cash-close-box {
+    background: var(--admin-card, #18181b);
+    border: 1px solid var(--admin-border, #27272a);
+    border-radius: 10px;
+    padding: 1.25rem;
+    margin-bottom: 1.75rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.cash-close-title {
+    margin: 0 0 0.35rem 0;
+    font-size: 1.2rem;
+}
+
+.cash-close-summary {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--admin-muted);
+}
+
+.cash-close-actions {
+    display: flex;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+}
+.orders-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid var(--admin-border, #27272a);
+}
+
+.orders-section-title {
+    margin: 0;
+    font-size: 1.25rem;
+}
+
+.orders-filters {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.filter-order-btn {
+    border-radius: 999px;
+    padding: 0.4rem 0.9rem;
+    font-size: 0.85rem;
+    transition: all 0.15s ease;
+}
+
+.filter-order-btn:hover {
+    border-color: var(--admin-accent, #f5b800);
+    color: var(--admin-accent, #f5b800);
+}
+
+.filter-order-btn.active {
+    background: rgba(245, 184, 0, 0.14);
+    border-color: var(--admin-accent, #f5b800);
+    color: var(--admin-accent, #f5b800);
+    font-weight: 600;
+}

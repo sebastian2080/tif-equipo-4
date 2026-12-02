@@ -136,22 +136,14 @@
 
                 <!-- Filtros rápidos de comandas -->
                 <div class="orders-toolbar">
-                    <h2>Pedidos Anticipados</h2>
-                    <div class="filter-group" role="group" aria-label="Filtrar pedidos">
-                        <button type="button" class="btn-outline filter-order-btn active" data-filter="all" onclick="setOrderFilter('all', this)">
-                            Todos
-                        </button>
-                        <button type="button" class="btn-outline filter-order-btn" data-filter="mp" onclick="setOrderFilter('mp', this)">
-                            💳 Mercado Pago
-                        </button>
-                        <button type="button" class="btn-outline filter-order-btn" data-filter="local" onclick="setOrderFilter('local', this)">
-                            💵 Pago en Local
-                        </button>
-                        <button type="button" class="btn-outline filter-order-btn" data-filter="pending" onclick="setOrderFilter('pending', this)">
-                            ⏳ Pendientes de cobro
-                        </button>
-                    </div>
-                </div>
+    <h2 class="orders-section-title">Pedidos Anticipados</h2>
+    <div class="orders-filters" role="group" aria-label="Filtrar pedidos">
+        <button type="button" class="btn-outline filter-order-btn active" onclick="setOrderFilter('all', this)">Todos</button>
+        <button type="button" class="btn-outline filter-order-btn" onclick="setOrderFilter('mp', this)">💳 Mercado Pago</button>
+        <button type="button" class="btn-outline filter-order-btn" onclick="setOrderFilter('local', this)">💵 Pago en Local</button>
+        <button type="button" class="btn-outline filter-order-btn" onclick="setOrderFilter('pending', this)">⏳ Pendientes de cobro</button>
+    </div>
+</div>
 
                 <div id="admin-orders-list" class="orders-grid" aria-live="polite"></div>
             </section>
