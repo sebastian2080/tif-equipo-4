@@ -114,4 +114,18 @@ router.patch('/:orderId/status', (req, res) => {
     res.json({ message: 'Estado actualizado', order: orders[index] });
 });
 
-module.exports = router;
+
+// DELETE /api/orders/:orderId -> Elimina un pedido cancelado
+router.delete('/:orderId', (req, res) => {
+    const { orderId } = req.params;
+    const orders = JSON.parse(fs.readFileSync(ordersFilePath, 'utf-8'));
+    const filteredOrders = orders.filter(o => o.orderId !== orderId);
+
+    if (filteredOrders.length === orders.length) {
+        return res.status(404).json({ error: 'Orden no encontrada' });
+    }
+
+    fs.writeFileSync(ordersFilePath, JSON.stringify(filteredOrders, null, 2));
+    res.json({ message: 'Pedido eliminado correctamente' });
+});
+
