@@ -1,4 +1,3 @@
-
 [
   {
     "id": 1,
@@ -34,7 +33,7 @@
     "id": 4,
     "name": "Super Pancho + bebida Brio",
     "oldPrice": null,
-    "price": 2500,
+    "price": 3000,
     "description": "Pastel de papas casero gratinado.",
     "urlImg": "images/products/super-pancho.png"
   },
