@@ -167,7 +167,7 @@
     "price": 10000,
     "featured": true,
     "description": "Pizza Napolitana 8 porciones.",
-    "urlImg": "images/products/pizza napolitana.jfif"
+    "urlImg": "images/products/pizza-napolitana.jfif"
   },
   {
     "id": 18,
@@ -197,7 +197,7 @@
     "price": 10500,
     "featured": false,
     "description": "Sándwich de lomo completo con papas fritas.",
-    "urlImg": "images/products/lomito completo.jfif"
+    "urlImg": "images/products/lomito-completo.jfif"
   },
   {
     "id": 21,
@@ -207,7 +207,7 @@
     "price": 5500,
     "featured": true,
     "description": "Tarta de verdura individual.",
-    "urlImg": "images/products/tarta individual.jfif"
+    "urlImg": "images/products/tarta-individual.jfif"
   },
   {
     "id": 22,
@@ -217,7 +217,7 @@
     "price": 2500,
     "featured": false,
     "description": "Gaseosa Sprite bien fría.",
-    "urlImg": "images/products/sprite 600 ml.jfif"
+    "urlImg": "images/products/sprite-600-ml.jfif"
   },
   {
     "id": 23,

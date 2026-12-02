@@ -952,3 +952,203 @@ html {
         font-size: 0.82rem;
     }
 }
+/* ================= AJUSTES RESPONSIVE PARA CELULARES ================= */
+@media (max-width: 768px) {
+    html, body {
+        overflow-x: hidden;
+    }
+
+    .container {
+        padding: 0 0.85rem;
+    }
+
+    /* Banner superior y Navbar en una sola línea sin partir textos */
+    .top-banner {
+        font-size: 0.75rem;
+        padding: 0.35rem 0.6rem;
+    }
+
+    .navbar {
+        height: 62px;
+        gap: 0.4rem;
+    }
+
+    .brand {
+        gap: 0.45rem;
+        min-width: 0;
+    }
+
+    .brand-logo {
+        height: 34px;
+        max-height: 34px;
+        flex-shrink: 0;
+    }
+
+    .brand-text {
+        font-size: 1.25rem;
+        letter-spacing: 0.5px;
+        white-space: nowrap;
+    }
+
+    .nav-actions {
+        gap: 0.4rem;
+        flex-shrink: 0;
+    }
+
+    .cart-btn {
+        padding: 0.38rem 0.6rem;
+        font-size: 0.8rem;
+        white-space: nowrap;
+        gap: 0.3rem;
+    }
+
+    .menu-toggle {
+        padding: 0.3rem 0.55rem;
+        font-size: 1.2rem;
+    }
+
+    .nav-links {
+        top: 62px;
+        z-index: 120;
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.7);
+    }
+
+    /* Carrusel: Slide 1 con aire para flechas + Banners de imagen completos sin recorte */
+    .hero-carousel {
+        margin: 10px 0.65rem;
+        width: auto;
+        border-radius: 12px;
+    }
+
+    .hero-track {
+        align-items: center;
+    }
+
+    .hero-slide {
+        min-height: unset !important;
+        height: auto !important;
+    }
+
+    .hero-slide-main {
+        min-height: 360px !important;
+        padding: 2rem 2.6rem;
+    }
+
+    .hero-tag {
+        font-size: 0.78rem;
+        padding: 0.2rem 0.7rem;
+    }
+
+    .hero-slide-main h1 {
+        font-size: 2rem;
+        line-height: 1.08;
+    }
+
+    .hero-slide-main p {
+        font-size: 0.92rem;
+        margin-bottom: 1.35rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+        gap: 0.65rem;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+        padding: 0.65rem 1rem;
+    }
+
+    /* Banners de Canva (Slides 2, 3...) se muestran al 100% sin recortar bordes */
+    .hero-slide-image {
+        min-height: unset !important;
+        height: auto !important;
+        background-color: #121212;
+    }
+
+    .hero-slide-image img {
+        width: 100% !important;
+        height: auto !important;
+        object-fit: contain !important;
+        display: block;
+    }
+
+    .hero-arrow {
+        width: 30px;
+        height: 30px;
+        font-size: 0.95rem;
+        background-color: rgba(18, 18, 18, 0.85);
+    }
+
+    .hero-arrow.prev {
+        left: 6px;
+    }
+
+    .hero-arrow.next {
+        right: 6px;
+    }
+
+    /* Secciones, grillas y contacto */
+    .section {
+        padding: 2.5rem 0;
+    }
+
+    .section-title {
+        font-size: 1.85rem;
+    }
+
+    .section-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .section-header .btn {
+        width: 100%;
+    }
+
+    .grid-cards {
+        grid-template-columns: 1fr;
+        gap: 1.1rem;
+    }
+
+    main .section .container > div[style*="grid-template-columns"] {
+        grid-template-columns: 1fr !important;
+        gap: 1.25rem !important;
+    }
+
+    .info-card {
+        padding: 1.25rem;
+    }
+
+    /* Modal del carrito en celular */
+    .modal-box {
+        padding: 1.25rem;
+        max-height: 88vh;
+    }
+
+    .modal-header h2 {
+        font-size: 1.6rem;
+    }
+
+    .cart-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .qty-controls {
+        width: 100%;
+        justify-content: flex-end;
+    }
+}
+
+@media (max-width: 380px) {
+    .brand-text {
+        font-size: 1.1rem;
+    }
+
+    .cart-btn {
+        padding: 0.35rem 0.5rem;
+        font-size: 0.76rem;
+    }
+}
