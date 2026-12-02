@@ -15,19 +15,18 @@ router.get('/', (req, res) => {
 
 /* ============================================================================
    POST /api/orders -> REGISTRO DE ORDEN + MERCADO PAGO CHECKOUT PRO
-   - Si existe MP_ACCESS_TOKEN en el archivo .env, crea una preferencia real
-     en Mercado Pago y devuelve `initPoint` para redirigir al pago.
-   - Si todavía no cargaron el token, funciona en modo simulador local.
+   - Si existe MP_ACCESS_TOKEN en el archivo .env o como respaldo, crea una
+     preferencia real en Mercado Pago y devuelve `initPoint` para redirigir.
    ============================================================================ */
 router.post('/', async (req, res) => {
-const { items, total, modality, pickupDate, pickupTime, customerName, paymentMethod = 'mercadopago' } = req.body;
+    const { items, total, modality, pickupDate, pickupTime, customerName, paymentMethod = 'mercadopago' } = req.body;
     if (!items || items.length === 0 || !total) {
         return res.status(400).json({ error: 'Faltan datos obligatorios del pedido.' });
     }
 
     const orders = JSON.parse(fs.readFileSync(ordersFilePath, 'utf-8'));
     const orderNumber = `UB-${1000 + orders.length + 1}`;
-    const token = process.env.MP_ACCESS_TOKEN;
+    const token = process.env.MP_ACCESS_TOKEN || 'APP_USR-2184743427272734-112410-abd6e3cac10d17dc2ed767e44b2ea63d-3869732672';
     const hasValidToken = token && token !== 'PEGAR_AQUI_EL_ACCESS_TOKEN_DE_MERCADO_PAGO';
 
     const newOrder = {
@@ -38,18 +37,18 @@ const { items, total, modality, pickupDate, pickupTime, customerName, paymentMet
         modality: modality || 'Retiro en el local',
         pickupDate: pickupDate || 'Hoy',
         pickupTime: pickupTime || '18:00',
-       paymentProvider: paymentMethod === 'local' ? 'Pago en el local' : 'Mercado Pago',
-paymentStatus: paymentMethod === 'local' ? 'pending' : (hasValidToken ? 'pending' : 'approved'),
+        paymentProvider: paymentMethod === 'local' ? 'Pago en el local' : 'Mercado Pago',
+        paymentStatus: paymentMethod === 'local' ? 'pending' : (hasValidToken ? 'pending' : 'approved'),
         createdAt: new Date().toISOString()
     };
 
     try {
         let initPoint = null;
 
-if (hasValidToken && paymentMethod !== 'local') {
-                const client = new MercadoPagoConfig({ accessToken: token });
+        if (hasValidToken && paymentMethod !== 'local') {
+            const client = new MercadoPagoConfig({ accessToken: token });
             const preference = new Preference(client);
-            const baseUrl = process.env.BASE_URL || 'http://localhost:3000';
+            const baseUrl = process.env.BASE_URL || 'https://ultimo-bondi.onrender.com';
 
             const mpItems = items.map(item => ({
                 id: String(item.id),
@@ -68,7 +67,6 @@ if (hasValidToken && paymentMethod !== 'local') {
                         failure: `${baseUrl}/menu.html?mp_status=failure&order=${orderNumber}`,
                         pending: `${baseUrl}/menu.html?mp_status=pending&order=${orderNumber}`
                     }
-                    // auto_return: 'approved' -> comentado porque localhost no es HTTPS público
                 }
             });
 
@@ -83,10 +81,10 @@ if (hasValidToken && paymentMethod !== 'local') {
 
         res.status(201).json({
             message: paymentMethod === 'local'
-    ? 'Pedido registrado. Pago pendiente en el local.'
-    : hasValidToken
-        ? 'Preferencia de Mercado Pago generada'
-        : 'Orden registrada en modo simulador (falta configurar MP_ACCESS_TOKEN en .env)',
+                ? 'Pedido registrado. Pago pendiente en el local.'
+                : hasValidToken
+                    ? 'Preferencia de Mercado Pago generada'
+                    : 'Orden registrada en modo simulador (falta configurar MP_ACCESS_TOKEN en .env)',
             order: newOrder,
             initPoint
         });
